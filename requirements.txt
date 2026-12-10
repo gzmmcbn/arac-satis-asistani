@@ -1,0 +1,9 @@
+
+
+
+streamlit
+chromadb
+openai
+gTTS
+python-dotenv
+pysqlite3-binary
